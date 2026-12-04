@@ -215,6 +215,111 @@
         "message": "【慧洋-KY | 2637】主旨:補充公告本公司115年11月份自結盈餘 說明:未提供\n  🟡 一般觀望"
       }
     ],
-    "2026-12-04": []
+    "2026-12-04": [
+      {
+        "companyId": "4994",
+        "companyName": "傳奇",
+        "date": "115/12/04",
+        "time": "17:16",
+        "subject": "公告本公司115年11月份合併自結損益",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【傳奇 | 4994】主旨:公告本公司115年11月份合併自結損益 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "3003",
+        "companyName": "健和興",
+        "date": "115/12/04",
+        "time": "17:11",
+        "subject": "公告本公司115年11月份自結合併營收概算",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【健和興 | 3003】主旨:公告本公司115年11月份自結合併營收概算 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "2838",
+        "companyName": "聯邦銀",
+        "date": "115/12/04",
+        "time": "17:07",
+        "subject": "公布本行115年10月自結盈餘相關資訊。",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【聯邦銀 | 2838】主旨:公布本行115年10月自結盈餘相關資訊。 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "6278",
+        "companyName": "台表科",
+        "date": "115/12/04",
+        "time": "16:22",
+        "subject": "台表科115年11月份自結合併營收為新臺幣49.83億元",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【台表科 | 6278】主旨:台表科115年11月份自結合併營收為新臺幣49.83億元 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "2439",
+        "companyName": "美律",
+        "date": "115/12/04",
+        "time": "16:13",
+        "subject": "公告本公司自行結算115年11月集團合併營收",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【美律 | 2439】主旨:公告本公司自行結算115年11月集團合併營收 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "6581",
+        "companyName": "鋼聯",
+        "date": "115/12/04",
+        "time": "16:04",
+        "subject": "公告115年11月份合併自結損益",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【鋼聯 | 6581】主旨:公告115年11月份合併自結損益 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "3665",
+        "companyName": "貿聯-KY",
+        "date": "115/12/04",
+        "time": "16:00",
+        "subject": "公告本公司115年11月份自結合併營收",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【貿聯-KY | 3665】主旨:公告本公司115年11月份自結合併營收 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "2367",
+        "companyName": "燿華",
+        "date": "115/12/04",
+        "time": "15:43",
+        "subject": "係因本公司有價證券於集中交易市場達公布注意交易資訊標\r\n準，故公布相關財務業務等重大訊息，以利投資人區別瞭解。",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【燿華 | 2367】主旨:係因本公司有價證券於集中交易市場達公布注意交易資訊標\r\n準，故公布相關財務業務等重大訊息，以利投資人區別瞭解。 說明:未提供\n  🟡 一般觀望"
+      }
+    ]
   }
 }

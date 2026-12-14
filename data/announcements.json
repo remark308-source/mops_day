@@ -1141,6 +1141,85 @@
     ],
     "2026-12-12": [],
     "2026-12-13": [],
-    "2026-12-14": []
+    "2026-12-14": [
+      {
+        "companyId": "2883",
+        "companyName": "凱基金",
+        "date": "115/12/14",
+        "time": "18:44",
+        "subject": "公告本公司暨主要子公司115年11月份自結合併盈餘",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【凱基金 | 2883】主旨:公告本公司暨主要子公司115年11月份自結合併盈餘 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "2887",
+        "companyName": "台新新光金",
+        "date": "115/12/14",
+        "time": "17:33",
+        "subject": "公告本公司暨主要子公司115年11月份合併自結業績資料",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【台新新光金 | 2887】主旨:公告本公司暨主要子公司115年11月份合併自結業績資料 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "8404",
+        "companyName": "百和興業-KY",
+        "date": "115/12/14",
+        "time": "16:44",
+        "subject": "公告本公司115年11月份自結合併損益相關資訊",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【百和興業-KY | 8404】主旨:公告本公司115年11月份自結合併損益相關資訊 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "2882",
+        "companyName": "國泰金",
+        "date": "115/12/14",
+        "time": "16:30",
+        "subject": "公告本公司暨主要子公司115年11月自結合併稅後損益",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【國泰金 | 2882】主旨:公告本公司暨主要子公司115年11月自結合併稅後損益 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "5880",
+        "companyName": "合庫金",
+        "date": "115/12/14",
+        "time": "15:38",
+        "subject": "公告本公司暨主要子公司115年11月份自結合併盈餘",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【合庫金 | 5880】主旨:公告本公司暨主要子公司115年11月份自結合併盈餘 說明:未提供\n  🟡 一般觀望"
+      },
+      {
+        "companyId": "9938",
+        "companyName": "百和",
+        "date": "115/12/14",
+        "time": "14:35",
+        "subject": "公告本公司115年11月份自結合併損益相關資訊",
+        "clause": "未提供",
+        "description": "未提供",
+        "rating": "yellow",
+        "ratingLabel": "🟡 一般觀望",
+        "analysis": "",
+        "message": "【百和 | 9938】主旨:公告本公司115年11月份自結合併損益相關資訊 說明:未提供\n  🟡 一般觀望"
+      }
+    ]
   }
 }
